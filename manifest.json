@@ -1,0 +1,25 @@
+{
+  "name": "grass_42 Training Widget",
+  "short_name": "Training",
+  "description": "CS2 Training Widget — Falcons Academy 2028",
+  "start_url": "./widget.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#5ce07f",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
